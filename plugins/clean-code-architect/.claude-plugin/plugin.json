@@ -1,0 +1,6 @@
+{
+  "name": "clean-code-architect",
+  "version": "1.0.0",
+  "description": "Clean-code and anti-slop rules for writing, reviewing and refactoring code.",
+  "author": { "name": "Ivan Dyankov" }
+}

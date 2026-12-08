@@ -1,6 +1,5 @@
 {
   "permissions": {
-    "allow": [],
     "deny": [
       "NotebookEdit",
       "SendMessage",
@@ -10,8 +9,27 @@
       "ScheduleWakeup",
       "CronCreate",
       "CronDelete",
-      "CronList"
-    ]
+      "CronList",
+      "Bash(npx -y modern-web-guidance@latest:*)",
+      "ShareOnboardingGuide",
+      "ListAgents",
+      "DesignSync",
+      "PublishPlugin"
+    ],
+    "defaultMode": "auto"
+  },
+  "model": "opus[1m]",
+  "skillOverrides": {
+    "anthropic-skills:docs": "off",
+    "anthropic-skills:docx": "off",
+    "anthropic-skills:pptx": "off",
+    "anthropic-skills:pdf": "off",
+    "anthropic-skills:xlsx": "off",
+    "anthropic-skills:google-workspace": "off",
+    "anthropic-skills:morning": "off",
+    "anthropic-skills:artifact-emulator": "off",
+    "anthropic-skills:import-memory": "off",
+    "anthropic-skills:skill-creator": "off"
   },
   "disableBundledSkills": true,
   "disableRemoteControl": true,
@@ -20,5 +38,38 @@
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
-  }
+  },
+  "enabledPlugins": {
+    "ponytail@ponytail": true,
+    "gopls-lsp@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "modern-web-guidance@googlechrome": true,
+    "second-brain@ai-agent-artefacts": true,
+    "clean-code-architect@ai-agent-artefacts": true
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      },
+      "autoUpdate": true
+    },
+    "googlechrome": {
+      "source": {
+        "source": "github",
+        "repo": "GoogleChrome/modern-web-guidance"
+      }
+    },
+    "ai-agent-artefacts": {
+      "source": {
+        "source": "github",
+        "repo": "ivdyankov/ai-agent-artefacts"
+      }
+    }
+  },
+  "effortLevel": "high",
+  "tui": "fullscreen",
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "dark-ansi"
 }

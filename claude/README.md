@@ -1,11 +1,16 @@
 # Claude Code Configuration
 
 This folder documents my preferred Claude Code settings and interface
-customizations. The configuration files are kept in the nested
-[`.claude/`](.claude/) directory:
+customizations.
 
-- [`settings.json`](.claude/settings.json) — project-level permissions and
-  feature preferences.
+- [`CLAUDE.md`](CLAUDE.md): my global instructions (`~/.claude/CLAUDE.md`).
+  Responses in ASD-STE100 Simplified Technical English, evidence for every claim,
+  drafts before outward-facing writes, and test names as acceptance criteria.
+
+The configuration files are kept in the nested [`.claude/`](.claude/) directory:
+
+- [`settings.json`](.claude/settings.json) — permissions, feature preferences,
+  and the plugins I use.
 - [`statusline-command.sh`](.claude/statusline-command.sh) — a two-line,
   color-coded status line showing the model, working directory, Git branch and
   dirty state, token usage, session duration, and cost.
