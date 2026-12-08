@@ -12,10 +12,6 @@
 - Before you post to Jira, GitHub, Slack, or another external service (comments, tickets, PR descriptions, edits), show me a draft in chat. Post only after I approve it.
 - For a PR description, read the repo's `.github/pull_request_template.md` (or `docs/`, root) first and fill in every section.
 
-# Jira
-- Jira site: <your-site>.atlassian.net. Use the Atlassian Rovo MCP.
-- When I give you a ticket or comment URL, get the ticket description, the full comment thread, and the linked context. Then examine the related code.
-
 # Code style
 - Use self-documenting code: intention-revealing names, not comments. Keep JSDoc short. Write comments only for a "why" that a name cannot show.
 - Do not extract single-use helpers only to name a step.
