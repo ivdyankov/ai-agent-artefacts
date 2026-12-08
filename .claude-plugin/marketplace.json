@@ -1,0 +1,19 @@
+{
+  "name": "ai-agent-artefacts",
+  "owner": {
+    "name": "Ivan Dyankov"
+  },
+  "description": "Claude Code plugins for a per-project Obsidian second brain and clean-code rules.",
+  "plugins": [
+    {
+      "name": "second-brain",
+      "source": "./plugins/second-brain",
+      "description": "Use an Obsidian vault as a per-project second brain: hub, conventions, decisions and tickets."
+    },
+    {
+      "name": "clean-code-architect",
+      "source": "./plugins/clean-code-architect",
+      "description": "Clean-code and anti-slop rules for writing, reviewing and refactoring code."
+    }
+  ]
+}

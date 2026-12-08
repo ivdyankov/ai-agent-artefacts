@@ -1,0 +1,6 @@
+{
+  "name": "second-brain",
+  "version": "1.0.0",
+  "description": "Use an Obsidian vault as a per-project second brain: hub, conventions, decisions and tickets.",
+  "author": { "name": "Ivan Dyankov" }
+}
